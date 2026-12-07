@@ -4,7 +4,9 @@
 
 Every layer of this system was built from scratch: the quadrotor chassis (Fusion 360 + 3D print), the ESP32 real-time flight controller, the BLE/LoRa communication chain, the Flutter mobile app, the RL system, and the Unity HDRP digital twin. No off-the-shelf flight stack, no Betaflight, no simulation-to-real transfer.
 
-> 🏆 **Winner of the Yale SEA Most Outstanding STEM Exhibit** - Unga Forskare 2026 National Final (Sweden's Young Researchers national championship)
+> 🏆 **Winner of the YSEA Award for Most Outstanding Exhibit** (Physics, Computer Science, Engineering, or Chemistry) - Unga Forskare 2026 National Final (Sweden's Young Researchers national championship)
+> 
+> 📜 [Award certificate](docs/ysea_certificate.jpg) (each team member received an individual certificate)
 > 
 > 📄 [Official winners list (Swedish)](https://ungaforskare.se/wp-content/uploads/2026/04/alla-vinnare-uuf-2026.pdf) (Drone Control System)
 > 
